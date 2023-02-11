@@ -1,6 +1,6 @@
 # Spis treści
 ## Podstrony: 
-* [JavaDoc](pages/JavaDoc)
+* [JavaDoc](JavaDoc)
 * PyDoc 
 * Sphinx 
 * phpDocumentator 
