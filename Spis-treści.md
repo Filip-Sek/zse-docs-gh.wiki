@@ -1,1 +1,7 @@
-Welcome to the zse-docs-gh wiki!
+# Spis treści
+## Podstrony: 
+* JavaDoc 
+* PyDoc 
+* Sphinx 
+* phpDocumentator 
+* Autor
